@@ -1,5 +1,9 @@
 # Changelog
 
+## 14.2.1
+
+- Tokens are now called « token » instead of « jeton », as in the French translations of Foundry and D&D 5e (thanks Kameleau).
+
 ## 14.2.0
 
 - The module is now available in French, reviewed by Kameleau. Thank you!

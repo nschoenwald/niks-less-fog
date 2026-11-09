@@ -6,16 +6,16 @@
         "hint": "Opacité de la couche de brouillard. Par défaut uniquement pour les MJ (de 0 à 1, où 0 est entièrement transparent et 1 entièrement opaque). La valeur par défaut de Less Fog est 0,75. Sans ce module, la valeur est 1,0."
       },
       "revealTokens": {
-        "name": "Révéler les jetons",
-        "hint": "Révèle en permanence au MJ tous les jetons de la scène."
+        "name": "Révéler les tokens",
+        "hint": "Révèle en permanence au MJ tous les tokens de la scène."
       },
       "affectAll": {
         "name": "Révéler à tous les joueurs",
-        "hint": "Révèle les zones inexplorées et les jetons à tous les joueurs (utile si vous voulez seulement connaître la ligne de vue)."
+        "hint": "Révèle les zones inexplorées et les tokens à tous les joueurs (utile si vous voulez seulement connaître la ligne de vue)."
       },
       "gmVisionButton": {
         "name": "Bouton Vision MJ",
-        "hint": "Ajoute aux contrôles des jetons un bouton permettant au MJ d'activer ou de désactiver le brouillard de guerre. Indisponible avec le système PF2e, qui fournit son propre bouton."
+        "hint": "Ajoute aux contrôles des tokens un bouton permettant au MJ d'activer ou de désactiver le brouillard de guerre. Indisponible avec le système PF2e, qui fournit son propre bouton."
       },
       "showAllToGM": {
         "name": "Tout montrer au MJ"
