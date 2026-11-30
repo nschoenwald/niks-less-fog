@@ -2,10 +2,10 @@
     "id": "niks-less-fog",
     "title": "Nik's Less Fog",
     "description": "This module allows adjustments to the appearance of the FOW.",
-    "version": "14.2.1",
+    "version": "14.2.2",
     "compatibility": {
         "minimum": "14",
-        "verified": "14"
+        "verified": "14.371"
     },
     "authors": [
         {

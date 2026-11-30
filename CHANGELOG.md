@@ -1,5 +1,9 @@
 # Changelog
 
+## 14.2.2
+
+- Verified with Foundry 14.371. Nothing else changes.
+
 ## 14.2.1
 
 - Tokens are now called « token » instead of « jeton », as in the French translations of Foundry and D&D 5e (thanks Kameleau).
